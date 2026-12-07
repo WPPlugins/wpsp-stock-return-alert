@@ -1,0 +1,125 @@
+/* Branded header — product icon + title, above the tabs. */
+.wpsp-stock-return-alert-settings-header {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 16px 0 4px;
+}
+
+.wpsp-stock-return-alert-settings-header__icon {
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	flex-shrink: 0;
+}
+
+.wpsp-stock-return-alert-settings-header__title {
+	margin: 0;
+}
+
+.wpsp-stock-return-alert-upgrade-banner {
+	background: #fff3cd;
+	border-left: 4px solid #ffc107;
+	padding: 10px 16px;
+	margin: 12px 0;
+	border-radius: 6px;
+}
+
+/*
+ * Settings panel — the bordered card wrapping the tabs and their content.
+ * Deliberately mirrors WPSP Stock Return Alert Pro's wpsp-stock-return-alert-pro-settings-panel chrome
+ * (same card, same tab shape, same spacing) so Free and Pro read as the
+ * same quality of product — only the accent color differs, using WordPress
+ * admin's own default blue instead of Pro's violet, since violet is this
+ * ecosystem's established Pro-tier signifier (see WPSP Stock Return Alert Pro's own
+ * admin.css) and should stay a Pro-only visual cue.
+ */
+.wpsp-stock-return-alert-settings-panel {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba( 0, 0, 0, 0.04 );
+	margin-top: 16px;
+	overflow: hidden;
+}
+
+.wpsp-stock-return-alert-settings-panel .nav-tab-wrapper {
+	margin: 0;
+	padding: 10px 10px 0;
+	border-bottom: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.wpsp-stock-return-alert-settings-panel .nav-tab {
+	border: 1px solid #dcdcde;
+	border-bottom: none;
+	border-radius: 6px 6px 0 0;
+	background: #eef0f1;
+	color: #50575e;
+	margin-right: 4px;
+	margin-bottom: 0;
+	padding: 8px 16px;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.wpsp-stock-return-alert-settings-panel .nav-tab:hover {
+	background: #fff;
+	color: #2271b1;
+}
+
+.wpsp-stock-return-alert-settings-panel .nav-tab-active,
+.wpsp-stock-return-alert-settings-panel .nav-tab-active:hover {
+	background: #fff;
+	border-color: #dcdcde;
+	color: #2271b1;
+	position: relative;
+	top: 1px;
+}
+
+.wpsp-stock-return-alert-settings-panel .wpsp-stock-return-alert-settings-panel__content {
+	padding: 24px 24px 20px;
+}
+
+.wpsp-stock-return-alert-settings-panel .form-table th {
+	padding-left: 0;
+}
+
+.wpsp-stock-return-alert-settings-panel .form-table input[type="text"],
+.wpsp-stock-return-alert-settings-panel .form-table textarea {
+	border-radius: 6px;
+	border-color: #c3c4c7;
+}
+
+.wpsp-stock-return-alert-settings-panel .form-table input:focus,
+.wpsp-stock-return-alert-settings-panel .form-table textarea:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.wpsp-stock-return-alert-settings-panel .button,
+.wpsp-stock-return-alert-settings-panel .button-secondary {
+	border-radius: 6px;
+}
+
+.wpsp-stock-return-alert-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: .85em;
+	font-weight: 600;
+}
+
+.wpsp-stock-return-alert-status--notified {
+	background: #edfaef;
+	color: #00a32a;
+}
+
+.wpsp-stock-return-alert-status--waiting {
+	background: #f6f7f7;
+	color: #646970;
+}
+
+.wpsp-stock-return-alert-status--unconfirmed {
+	background: #fcf9e8;
+	color: #8a6d00;
+}
